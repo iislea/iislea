@@ -2,7 +2,7 @@
 
 I am a Computer Science student passionate about solving complex problems across the entire stack. 
 
-* 🔭 I’m currently studying Computer Science at PJATK.
+* 🔭 I’m currently in my 3rd year of studies at PJATK.
 * 🌱 I’m currently focusing on **Fullstack Development** (Java + Frontend technologies).
 * 🚀 Looking forward to building scalable applications and growing as a developer!
 * 📫 How to reach me: [Let's connect on LinkedIn!](https://www.linkedin.com/in/your-super-long-ugly-link-here-123456)

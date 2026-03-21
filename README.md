@@ -5,4 +5,5 @@ I am a Computer Science student passionate about solving complex problems across
 * 🔭 I’m currently studying Computer Science at PJATK.
 * 🌱 I’m currently focusing on **Fullstack Development** (Java + Frontend technologies).
 * 🚀 Looking forward to building scalable applications and growing as a developer!
-* 📫 How to reach me: https://www.linkedin.com/in/kaya-kristensen-955126324?utm_source=share_via&utm_content=profile&utm_medium=member_ios
+* 📫 How to reach me: [Let's connect on LinkedIn!](https://www.linkedin.com/in/your-super-long-ugly-link-here-123456)
+
